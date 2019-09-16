@@ -4,8 +4,8 @@
 
 - **Clone the repo:** `git clone git@github.com:wix-incubator/pro-gallery.git`
 - **Install `lerna`:** `npm i -g lerna`
-- **Install Dependencies:** `lerna bootstrap --hoist`
-- **Run the packages:** `lerna run --parallel start`
+- **Install Dependencies:** `npm run bootstrap`
+- **Run the packages:** `npm run watch`
 
 The playground will open in `localhost:3000`, linked to a local instance of the gallery and layouts.
 
