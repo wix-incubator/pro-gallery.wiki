@@ -13,5 +13,7 @@ The use the layout fixer you need to:
 
 Use the playground's SSR Simulator example:
 1. [Importing and running the web component](https://github.com/wix/pro-gallery/blob/master/packages/ssr-simulator/src/components/gallery/layoutFixer.js)
-2. [Creating a separate bundle for the Layout Fixer](https://github.com/wix/pro-gallery/blob/46d90bc2f1e0f640021874d82ffd2b6f0d0907e3/packages/ssr-simulator/config/webpackConfigFactory.js#L38). Notice: this step will differ according to your framework. It will usually be a part of your `package.json`
-3. [Rendering the Layout Fixer with the Gallery](https://github.com/wix/pro-gallery/blob/46d90bc2f1e0f640021874d82ffd2b6f0d0907e3/packages/ssr-simulator/src/components/gallery/gallery.js#L116). Notice: render to Layout Fixer only is the container dimensions are unknown
+2. [Creating a separate bundle for the Layout Fixer](https://github.com/wix/pro-gallery/blob/46d90bc2f1e0f640021874d82ffd2b6f0d0907e3/packages/ssr-simulator/config/webpackConfigFactory.js#L38). 
+Notice: This step will differ according to your framework. It will usually be a part of your `package.json`
+3. [Rendering the Layout Fixer with the Gallery](https://github.com/wix/pro-gallery/blob/46d90bc2f1e0f640021874d82ffd2b6f0d0907e3/packages/ssr-simulator/src/components/gallery/gallery.js#L116). 
+Notice: Render the Layout Fixer only if the container dimensions are unknown
