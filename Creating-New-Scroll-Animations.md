@@ -49,14 +49,14 @@ reset | A boolean that when set as `true` will animate only as the user scroll. 
 
 ## Value Ranges of Different Animations
 
-Animation Type | Animated Element | Animated Css Property | Value Ranges | Recommended Range | Notes
+Animation Type | Animated Element | Animated Css Property | Value Ranges | Recommended Range | Additional Properties | Notes
 ---|---|---|---|---|---
 FADE | `opacity` | `item-wrapper` | 0: transparent -> 1: opaque | 0 - 1
 GRAYSCALE | `item-content` | `filter: grayscale` | 100: black & white -> 0: colored | 100 - 0
-SIZE | `item-wrapper` | `transform: scale` | 1: original size -> 0.9: 90% of size -> 1.1: 110% of size etc. | 0.95 - 1.1 | Since the animation is in percentage, bigger images will grow more than small images. Also, images might overlap one another in the spacing between them is too small
-SHADOW | `item-container` | `filter: drop-shadow` | 0: no shadow -> x: size of shadow in pixels | 0 - 30 | The shadow color is always black with 50% opacity
-ZOOM | `item-content` | `transform: scale` | 1: original size -> 0.9: 90% of size -> 1.1: 110% of size etc. | 1 - 1.35 | This animation expands the content of the item, but it remains inside its container
-BLUR | `item-content` | `filter:blur` | 0: no blur -> 100: blur of 100 pixels | 0 - 100 | Usually, the edges of the blurry image looks weird, it is best to combine it with a zoom animation
-ROTATE | `item-container` | `transform: rotate` | 0 - 90 | 0: no rotation -> -10: rotation of 10 degrees counter-clockwise -> 10: rotation of 10 degrees clockwise etc.
-HINGE | 
+SIZE | `item-wrapper` | `transform: scale` | 1: original size -> 0.9: 90% of size -> 1.1: 110% of size etc. | 0.95 - 1.1 | | Since the animation is in percentage, bigger images will grow more than small images. Also, images might overlap one another in the spacing between them is too small
+SHADOW | `item-container` | `filter: drop-shadow` | 0: no shadow -> x: size of shadow in pixels | 0 - 30 | | The shadow color is always black with 50% opacity
+ZOOM | `item-content` | `transform: scale` | 1: original size -> 0.9: 90% of size -> 1.1: 110% of size etc. | 1 - 1.35 | | This animation expands the content of the item, but it remains inside its container
+BLUR | `item-content` | `filter:blur` | 0: no blur -> 100: blur of 100 pixels | 0 - 100 | | Usually, the edges of the blurry image looks weird, it is best to combine it with a zoom animation
+ROTATE | `item-container` | `transform: rotate` | 0 - 90 | 0: no rotation -> -10: rotation of 10 degrees counter-clockwise -> 10: rotation of 10 degrees clockwise etc. | `hinge: center | top left | top right...` | Adding a `hinge` parameter sets the rotation center at that point
+ROUND | `item-wrapper` | `border-radius` | 0: no rounding -> 50%: full circle | 0 - 50 | 
 
