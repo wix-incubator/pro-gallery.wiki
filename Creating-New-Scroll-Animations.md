@@ -32,7 +32,7 @@ Notice that the animation array must be a valid JS object, without trailing comm
 
 Property Name | Purpose | Allowed Values
 ---|---|---
-Type | Animated Property | 'FADE', 'GRAYSCALE'
+Type | Animated Property | See available animation types below
 direction | The direction of the animation, Entry animation or Exit animation or both | `IN`, `OUT`, `BOTH`
 fromValue | The property value to START the animation with | Specific per each animation 
 toValue | The property value to END the animation with | Specific per each animation
@@ -40,7 +40,7 @@ fromPosition | The position to START the animation. For `IN` direction it is the
 toPosition | The position to END the animation. For `IN` direction it is the distance from the bottom of the screen. for `OUT` direction it is the distance from the top of the screen | Number of pixels (can be negative)
 iterations | The number of steps that the animation will span over. e.g. 1 iteration means that the item will transition from the `fromValue` to the `toValue` once it reaches the position, 10 iterations mean it will transition gradually in 10 sections that span over the range between `fromPosition` and `toPosition` | Any integer between 1 and 10
 transitionDuration | The duration in milliseconds of the animated transition between steps. The bigger the number, the "slower" the animation will appear | Any number between 100 and above (recommended 400)
-reset | A boolean that when set as `true` will animate only as the user scroll. Once the scroll stops, all gallery items will return to their unanimated appearance
+reset | A boolean that when set as `true` will animate only as the user scroll. Once the scroll stops, all gallery items will return to their unanimated appearance | `true` or `false`
 
 ## Value Ranges of Different Animations
 
