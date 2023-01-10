@@ -60,16 +60,17 @@ SHADOW | `item-container` | `filter` | 0: no shadow -> x: size of shadow in pixe
 SIZE | `item-wrapper` | `transform` | 1: original size -> 0.9: 90% of size -> 1.1: 110% of size etc. | 0.95 - 1.1 | | This animation expands / shrinks the container. Since the animation is in percentage, bigger images will grow more than small images. Also, images might overlap one another in the spacing between them is too small
 ZOOM | `item-content` | `transform` | 1: original size -> 0.9: 90% of size -> 1.1: 110% of size etc. | 1 - 1.35 | | This animation expands the content of the item, but it remains inside its container
 BLUR | `item-content` | `filter` | 0: no blur -> 100: blur of 100 pixels | 0 - 100 | | Usually, the edges of the blurry image looks weird, it is best to combine it with a zoom animation
-ROTATE | `item-container` | `transform` | 0: no rotation -> -10: rotation of 10 degrees counter-clockwise -> 10: rotation of 10 degrees clockwise etc. | 0 - 90 | `hinge`
 ROUND | `item-wrapper` | `border-radius` | 0: no rounding -> 50%: full circle | 0 - 50 | | |
 ONE_COLOR | `item-content` | `opacity` | 1: no color => 0: one color only | 0 - 1 | | |
 MAIN_COLOR | `item-content` | `opacity` | 1: no color => 0: main color only | 0 - 1 | | |
+ROTATE | `item-container` | `transform` | 0: no rotation -> -10: rotation of 10 degrees counter-clockwise -> 10: rotation of 10 degrees clockwise etc. | 0 - 90 | `hinge` | This animation rotates the entire container around the hinge parameter
+SPIRAL | `item-content` | `transform` | 0: no rotation -> -10: rotation of 10 degrees counter-clockwise -> 10: rotation of 10 degrees clockwise etc. | 0 - 90 | `hinge` | This animation rotates only the content of the image around the hinge parameter
 SQUEEZE | `item-content` | `transform` | 1: no squeeze -> 0.1: 10% of size | 0 - 1 | `direction` |
 FLIP | `item-wrapper` | `transform` | 0: no flip -> 90: fully perpendicular | 0 - 90 | `direction` |
 SLIDE | `item-wrapper` | `transform` | 0: no slide -> x: distance of x pixels | 0 - 500 | `direction` | This animations moves the entire image container
 APPEAR | `item-content` | `transform` | 0: no change -> x: distance of x pixels | 0 - 500 | `direction` | This animations moves the image inside the container
-PAN | `item-content` | `transform` | 1: image center -> 1.1: image grows by 10% and moves to its edge | 1 - 2 | `direction` | this animation both scales up the image and pans it with the scroll
-
+PAN | `item-content` | `transform` | 1.1: image grows by 10% and moves to its edge | 1 - 2 | `direction` | This animation both scales up the image and pans it with the scroll. In this animation the `toValue` has no effect, set only the `fromValue`.
+SKEW | `item-content`. | `transform` | 0: no change -> x: skew of x degrees | 0 - 30 | `hinge`, `direction` | This animation will skew the image inside the container around the specified hinge
 
 
 
