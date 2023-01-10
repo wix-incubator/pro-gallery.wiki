@@ -84,7 +84,4 @@ APPEAR | `item-content` | `transform` | 0: no change -> x: distance of x pixels 
 PAN | `item-content` | `transform` | 1.1: image grows by 10% and moves to its edge | 1 - 2 | `direction` | This animation both scales up the image and pans it with the scroll. In this animation the `toValue` has no effect, set only the `fromValue`.
 SKEW | `item-content`. | `transform` | 0: no change -> x: skew of x degrees | 0 - 30 | `hinge`, `direction` | This animation will skew the image inside the container around the specified hinge
 
-
-
-
-***
+**Have You Checked Out the [Demo Playground](https://pro-gallery-animation-builder.surge.sh/?layoutParams_structure_galleryLayout=0&behaviourParams_gallery_advancedScrollAnimation=%5B%7B%22type%22:%22SKEW%22,%22fromValue%22:10,%22toValue%22:0,%22fromAnchor%22:%22BOTTOM%22,%22toAnchor%22:%22BOTTOM%22,%22fromPosition%22:100,%22toPosition%22:200,%22iterations%22:5,%22transitionDuration%22:400,%22direction%22:%22LEFT%22,%22hinge%22:%22center%22,%22reset%22:false%7D,%7B%22type%22:%22FADE%22,%22fromValue%22:0,%22toValue%22:1,%22fromAnchor%22:%22BOTTOM%22,%22toAnchor%22:%22BOTTOM%22,%22fromPosition%22:0,%22toPosition%22:100,%22iterations%22:10,%22transitionDuration%22:400,%22reset%22:false%7D%5D) Yet?**
