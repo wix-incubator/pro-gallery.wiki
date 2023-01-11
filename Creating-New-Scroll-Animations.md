@@ -11,7 +11,8 @@ Notice that the animation array must be a valid JS object, without trailing comm
 
 ## Sample Animation
 ```
-{
+[
+  {
     type: 'SKEW',
     fromValue: 10,
     toValue: 0,
@@ -37,6 +38,7 @@ Notice that the animation array must be a valid JS object, without trailing comm
     transitionDuration: 400,
     reset: false
   }
+]
 ```
 
 **[Demo Playground Here Too!](https://pro-gallery-animation-builder.surge.sh/?layoutParams_structure_galleryLayout=0&behaviourParams_gallery_advancedScrollAnimation=%5B%7B%22type%22:%22SKEW%22,%22fromValue%22:10,%22toValue%22:0,%22fromAnchor%22:%22BOTTOM%22,%22toAnchor%22:%22BOTTOM%22,%22fromPosition%22:100,%22toPosition%22:200,%22iterations%22:5,%22transitionDuration%22:400,%22direction%22:%22LEFT%22,%22hinge%22:%22center%22,%22reset%22:false%7D,%7B%22type%22:%22FADE%22,%22fromValue%22:0,%22toValue%22:1,%22fromAnchor%22:%22BOTTOM%22,%22toAnchor%22:%22BOTTOM%22,%22fromPosition%22:0,%22toPosition%22:100,%22iterations%22:10,%22transitionDuration%22:400,%22reset%22:false%7D%5D)**
