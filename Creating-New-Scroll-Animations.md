@@ -24,7 +24,8 @@ Notice that the animation array must be a valid JS object, without trailing comm
     transitionDuration: 400,
     direction: 'LEFT',
     hinge: 'center',
-    reset: false
+    reset: false,
+    ease: true
   },
   {
     type: 'FADE',
