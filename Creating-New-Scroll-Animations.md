@@ -61,7 +61,7 @@ fromPosition | The distance from the `fromAnchor` to START the animation | Numbe
 toPosition | The distance from the `toAnchor` to END the animation | Number of pixels (can be negative)
 iterations | The number of steps that the animation will span over. e.g. 1 iteration means that the item will transition from the `fromValue` to the `toValue` once it reaches the position, 10 iterations mean it will transition gradually in 10 sections that span over the range between `fromPosition` and `toPosition` | Any integer between 1 and 10
 transitionDuration | The duration in milliseconds of the animated transition between steps. The bigger the number, the "slower" the animation will appear | Any number between 100 and above (recommended 400)
-ease | use linear or ease transition between steps | `true` of `false`
+ease | use linear or ease transition between steps | one of the [CSS easing functions](https://easings.net/#)
 reset | A boolean that when set as `true` will animate only as the user scroll. Once the scroll stops, all gallery items will return to their unanimated appearance | `true` or `false`
 hinge (when optional) | The rotation pin point for rotation animation | `center`, `top left`, `top right`, `bottom left`, `bottom right`
 direction (when optional) | The direction of the animation transition | `UP`, `DOWN`, `LEFT`, `RIGHT`
@@ -87,5 +87,6 @@ SLIDE | `item-wrapper` | `transform` | 0: no slide -> x: distance of x pixels | 
 APPEAR | `item-content` | `transform` | 0: no change -> x: distance of x pixels | 0 - 500 | `direction` | This animations moves the image inside the container
 PAN | `item-content` | `transform` | 1.1: image grows by 10% and moves to its edge | 1 - 2 | `direction` | This animation both scales up the image and pans it with the scroll. In this animation the `toValue` has no effect, set only the `fromValue`.
 SKEW | `item-content`. | `transform` | 0: no change -> x: skew of x degrees | 0 - 30 | `hinge`, `direction` | This animation will skew the image inside the container around the specified hinge
+
 
 **Have You Checked Out the [Demo Playground](https://pro-gallery-animation-builder.surge.sh/?layoutParams_structure_galleryLayout=0&behaviourParams_gallery_advancedScrollAnimation=%5B%7B%22type%22:%22SKEW%22,%22fromValue%22:10,%22toValue%22:0,%22fromAnchor%22:%22BOTTOM%22,%22toAnchor%22:%22BOTTOM%22,%22fromPosition%22:100,%22toPosition%22:200,%22iterations%22:5,%22transitionDuration%22:400,%22direction%22:%22LEFT%22,%22hinge%22:%22center%22,%22reset%22:false%7D,%7B%22type%22:%22FADE%22,%22fromValue%22:0,%22toValue%22:1,%22fromAnchor%22:%22BOTTOM%22,%22toAnchor%22:%22BOTTOM%22,%22fromPosition%22:0,%22toPosition%22:100,%22iterations%22:10,%22transitionDuration%22:400,%22reset%22:false%7D%5D) Yet?**
