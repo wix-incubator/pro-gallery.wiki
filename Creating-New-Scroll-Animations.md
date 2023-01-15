@@ -60,6 +60,7 @@ fromPosition | The distance from the `fromAnchor` to START the animation | Numbe
 toPosition | The distance from the `toAnchor` to END the animation | Number of pixels (can be negative)
 iterations | The number of steps that the animation will span over. e.g. 1 iteration means that the item will transition from the `fromValue` to the `toValue` once it reaches the position, 10 iterations mean it will transition gradually in 10 sections that span over the range between `fromPosition` and `toPosition` | Any integer between 1 and 10
 transitionDuration | The duration in milliseconds of the animated transition between steps. The bigger the number, the "slower" the animation will appear | Any number between 100 and above (recommended 400)
+ease | use linear or ease transition between steps | `true` of `false`
 reset | A boolean that when set as `true` will animate only as the user scroll. Once the scroll stops, all gallery items will return to their unanimated appearance | `true` or `false`
 hinge (when optional) | The rotation pin point for rotation animation | `center`, `top left`, `top right`, `bottom left`, `bottom right`
 direction (when optional) | The direction of the animation transition | `UP`, `DOWN`, `LEFT`, `RIGHT`
