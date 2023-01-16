@@ -85,7 +85,7 @@ SQUEEZE | `item-content` | `transform` | 1: no squeeze -> 0.1: 10% of size | 0 -
 FLIP | `item-wrapper` | `transform` | 0: no flip -> 90: fully perpendicular | 0 - 90 | `direction` |
 SLIDE | `item-wrapper` | `transform` | 0: no slide -> x: distance of x pixels | 0 - 500 | `direction` | This animations moves the entire image container
 APPEAR | `item-content` | `transform` | 0: no change -> x: distance of x pixels | 0 - 500 | `direction` | This animations moves the image inside the container
-PAN | `item-content` | `transform` | 1.1: image grows by 10% and moves to its edge | 1 - 2 | `direction` | This animation both scales up the image and pans it with the scroll. In this animation the `toValue` has no effect, set only the `fromValue`.
+PAN | `item-content` | `transform` | 1.1: image grows by 10% and moves to its edge | 1.0 - 2.0 | `direction` | This animation both scales up the image and pans it with the scroll. In this animation the `toValue` has no effect, set only the `fromValue`.
 SKEW | `item-content`. | `transform` | 0: no change -> x: skew of x degrees | 0 - 30 | `hinge`, `direction` | This animation will skew the image inside the container around the specified hinge
 
 
