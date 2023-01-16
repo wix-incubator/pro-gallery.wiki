@@ -60,6 +60,7 @@ toAnchor | The window anchor from which to measure the animation END position | 
 fromPosition | The distance from the `fromAnchor` to START the animation | Number of pixels (can be negative)
 toPosition | The distance from the `toAnchor` to END the animation | Number of pixels (can be negative)
 iterations | The number of steps that the animation will span over. e.g. 1 iteration means that the item will transition from the `fromValue` to the `toValue` once it reaches the position, 10 iterations mean it will transition gradually in 10 sections that span over the range between `fromPosition` and `toPosition` | Any integer between 1 and 10
+randomOffset | Adds a random offset between 0 and the specified number to each image separately | Number of pixels
 transitionDuration | The duration in milliseconds of the animated transition between steps. The bigger the number, the "slower" the animation will appear | Any number between 100 and above (recommended 400)
 ease | use linear or ease transition between steps | one of the [CSS easing functions](https://easings.net/#)
 reset | A boolean that when set as `true` will animate only as the user scroll. Once the scroll stops, all gallery items will return to their unanimated appearance | `true` or `false`
