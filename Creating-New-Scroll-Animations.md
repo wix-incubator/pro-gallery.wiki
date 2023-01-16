@@ -25,7 +25,7 @@ Notice that the animation array must be a valid JS object, without trailing comm
     direction: 'LEFT',
     hinge: 'center',
     reset: false,
-    ease: true
+    ease: 'easeInOutBack'
   },
   {
     type: 'FADE',
