@@ -54,8 +54,8 @@ Property Name | Purpose | Allowed Values
 Type | Animated Property | See available animation types below
 fromValue | The property value to START the animation with | Specific per each animation 
 toValue | The property value to END the animation with | Specific per each animation
-fromAnchor | The window anchor from which to measure the animation START position | `TOP`, `BOTTOM`
-toAnchor | The window anchor from which to measure the animation END position | `TOP`, `BOTTOM`
+fromAnchor | The window anchor from which to measure the animation START position | `EXIT`, `ENTRY`
+toAnchor | The window anchor from which to measure the animation END position | `EXIT`, `ENTRY`
 fromPosition | The distance from the `fromAnchor` to START the animation | Number of pixels (can be negative)
 toPosition | The distance from the `toAnchor` to END the animation | Number of pixels (can be negative)
 iterations | The number of steps that the animation will span over. e.g. 1 iteration means that the item will transition from the `fromValue` to the `toValue` once it reaches the position, 10 iterations mean it will transition gradually in 10 sections that span over the range between `fromPosition` and `toPosition` | Any integer between 1 and 10
