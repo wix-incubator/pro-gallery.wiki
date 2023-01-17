@@ -63,7 +63,6 @@ iterations | The number of steps that the animation will span over. e.g. 1 itera
 randomOffset | Adds a random offset between 0 and the specified number to each image separately | Number of pixels
 transitionDuration | The duration in milliseconds of the animated transition between steps. The bigger the number, the "slower" the animation will appear | Any number between 100 and above (recommended 400)
 ease | use linear or ease transition between steps | one of the [CSS easing functions](https://easings.net/#)
-reset | A boolean that when set as `true` will animate only as the user scroll. Once the scroll stops, all gallery items will return to their unanimated appearance | `true` or `false`
 hinge (when optional) | The rotation pin point for rotation animation | `center`, `top left`, `top right`, `bottom left`, `bottom right`
 direction (when optional) | The direction of the animation transition | `UP`, `DOWN`, `LEFT`, `RIGHT`
 
