@@ -3,7 +3,7 @@
 This feature allows you to create new and innovative scroll animations by combining several animations into one.
 
 
-**[Demo Playground Here!](https://pro-gallery-animation-builder.surge.sh/?layoutParams_structure_galleryLayout=0&behaviourParams_gallery_advancedScrollAnimation=%5B%7B%22type%22:%22SKEW%22,%22fromValue%22:10,%22toValue%22:0,%22fromAnchor%22:%22BOTTOM%22,%22toAnchor%22:%22BOTTOM%22,%22fromPosition%22:100,%22toPosition%22:200,%22iterations%22:5,%22transitionDuration%22:400,%22direction%22:%22LEFT%22,%22hinge%22:%22center%22,%22reset%22:false%7D,%7B%22type%22:%22FADE%22,%22fromValue%22:0,%22toValue%22:1,%22fromAnchor%22:%22BOTTOM%22,%22toAnchor%22:%22BOTTOM%22,%22fromPosition%22:0,%22toPosition%22:100,%22iterations%22:10,%22transitionDuration%22:400,%22reset%22:false%7D%5D)**
+**[Demo Playground Here!](https://pro-gallery-animation-builder.surge.sh/?layoutParams_structure_galleryLayout=0&behaviourParams_gallery_advancedScrollAnimation=%5B%7B%22type%22:%22SKEW%22,%22fromValue%22:10,%22toValue%22:0,%22fromAnchor%22:%22BOTTOM%22,%22toAnchor%22:%22BOTTOM%22,%22fromPosition%22:100,%22toPosition%22:200,%22iterations%22:10,%22transitionDuration%22:400,%22direction%22:%22LEFT%22,%22hinge%22:%22center%22,%22ease%22:%22easeInOutBack%22%7D,%7B%22type%22:%22FADE%22,%22fromValue%22:0,%22toValue%22:1,%22fromAnchor%22:%22BOTTOM%22,%22toAnchor%22:%22BOTTOM%22,%22fromPosition%22:0,%22toPosition%22:0,%22iterations%22:1,%22transitionDuration%22:2000,%22randomOffset%22:100%7D%5D)**
 
 ## Basic Usage
 Scroll Animations are defined as an array of objects. Each object defines a separate animation that will act simultaneously as the users scrolls. The array should be set as the `Advanced Scroll Animation` property (`behaviourParams_gallery_advancedScrollAnimation`) that appears under Animations in the playground.
@@ -20,11 +20,10 @@ Notice that the animation array must be a valid JS object, without trailing comm
     toAnchor: 'BOTTOM',
     fromPosition: 100,
     toPosition: 200,
-    iterations: 5,
+    iterations: 10,
     transitionDuration: 400,
     direction: 'LEFT',
     hinge: 'center',
-    reset: false,
     ease: 'easeInOutBack'
   },
   {
@@ -34,15 +33,15 @@ Notice that the animation array must be a valid JS object, without trailing comm
     fromAnchor: 'BOTTOM',
     toAnchor: 'BOTTOM',
     fromPosition: 0,
-    toPosition: 100,
+    toPosition: 0,
     iterations: 1,
-    transitionDuration: 400,
-    reset: false
+    transitionDuration: 1000,
+    randomOffset: 100,
   }
 ]
 ```
 
-**[Demo Playground Here Too!](https://pro-gallery-animation-builder.surge.sh/?layoutParams_structure_galleryLayout=0&behaviourParams_gallery_advancedScrollAnimation=%5B%7B%22type%22:%22SKEW%22,%22fromValue%22:10,%22toValue%22:0,%22fromAnchor%22:%22BOTTOM%22,%22toAnchor%22:%22BOTTOM%22,%22fromPosition%22:100,%22toPosition%22:200,%22iterations%22:5,%22transitionDuration%22:400,%22direction%22:%22LEFT%22,%22hinge%22:%22center%22,%22reset%22:false%7D,%7B%22type%22:%22FADE%22,%22fromValue%22:0,%22toValue%22:1,%22fromAnchor%22:%22BOTTOM%22,%22toAnchor%22:%22BOTTOM%22,%22fromPosition%22:0,%22toPosition%22:100,%22iterations%22:10,%22transitionDuration%22:400,%22reset%22:false%7D%5D)**
+**[Demo Playground Here Too!](https://pro-gallery-animation-builder.surge.sh/?layoutParams_structure_galleryLayout=0&behaviourParams_gallery_advancedScrollAnimation=%5B%7B%22type%22:%22SKEW%22,%22fromValue%22:10,%22toValue%22:0,%22fromAnchor%22:%22BOTTOM%22,%22toAnchor%22:%22BOTTOM%22,%22fromPosition%22:100,%22toPosition%22:200,%22iterations%22:10,%22transitionDuration%22:400,%22direction%22:%22LEFT%22,%22hinge%22:%22center%22,%22ease%22:%22easeInOutBack%22%7D,%7B%22type%22:%22FADE%22,%22fromValue%22:0,%22toValue%22:1,%22fromAnchor%22:%22BOTTOM%22,%22toAnchor%22:%22BOTTOM%22,%22fromPosition%22:0,%22toPosition%22:0,%22iterations%22:1,%22transitionDuration%22:2000,%22randomOffset%22:100%7D%5D)**
 
 ## Combining Animations
 
@@ -89,4 +88,4 @@ PAN | `item-content` | `transform` | 1.1: image grows by 10% and moves to its ed
 SKEW | `item-content`. | `transform` | 0: no change -> x: skew of x degrees | 0 - 30 | `hinge`, `direction` | This animation will skew the image inside the container around the specified hinge
 
 
-**Have You Checked Out the [Demo Playground](https://pro-gallery-animation-builder.surge.sh/?layoutParams_structure_galleryLayout=0&behaviourParams_gallery_advancedScrollAnimation=%5B%7B%22type%22:%22SKEW%22,%22fromValue%22:10,%22toValue%22:0,%22fromAnchor%22:%22BOTTOM%22,%22toAnchor%22:%22BOTTOM%22,%22fromPosition%22:100,%22toPosition%22:200,%22iterations%22:5,%22transitionDuration%22:400,%22direction%22:%22LEFT%22,%22hinge%22:%22center%22,%22reset%22:false%7D,%7B%22type%22:%22FADE%22,%22fromValue%22:0,%22toValue%22:1,%22fromAnchor%22:%22BOTTOM%22,%22toAnchor%22:%22BOTTOM%22,%22fromPosition%22:0,%22toPosition%22:100,%22iterations%22:10,%22transitionDuration%22:400,%22reset%22:false%7D%5D) Yet?**
+**Have You Checked Out the [Demo Playground](https://pro-gallery-animation-builder.surge.sh/?layoutParams_structure_galleryLayout=0&behaviourParams_gallery_advancedScrollAnimation=%5B%7B%22type%22:%22SKEW%22,%22fromValue%22:10,%22toValue%22:0,%22fromAnchor%22:%22BOTTOM%22,%22toAnchor%22:%22BOTTOM%22,%22fromPosition%22:100,%22toPosition%22:200,%22iterations%22:10,%22transitionDuration%22:400,%22direction%22:%22LEFT%22,%22hinge%22:%22center%22,%22ease%22:%22easeInOutBack%22%7D,%7B%22type%22:%22FADE%22,%22fromValue%22:0,%22toValue%22:1,%22fromAnchor%22:%22BOTTOM%22,%22toAnchor%22:%22BOTTOM%22,%22fromPosition%22:0,%22toPosition%22:0,%22iterations%22:1,%22transitionDuration%22:2000,%22randomOffset%22:100%7D%5D) Yet?**
