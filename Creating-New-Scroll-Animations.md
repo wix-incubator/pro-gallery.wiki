@@ -16,8 +16,8 @@ Notice that the animation array must be a valid JS object, without trailing comm
     type: 'SKEW',
     fromValue: 10,
     toValue: 0,
-    fromAnchor: 'BOTTOM',
-    toAnchor: 'BOTTOM',
+    fromAnchor: 'ENTRY',
+    toAnchor: 'ENTRY',
     fromPosition: 100,
     toPosition: 200,
     iterations: 10,
@@ -30,8 +30,8 @@ Notice that the animation array must be a valid JS object, without trailing comm
     type: 'FADE',
     fromValue: 0,
     toValue: 1,
-    fromAnchor: 'BOTTOM',
-    toAnchor: 'BOTTOM',
+    fromAnchor: 'ENTRY',
+    toAnchor: 'ENTRY',
     fromPosition: 0,
     toPosition: 0,
     iterations: 1,
@@ -63,7 +63,7 @@ randomOffset | Adds a random offset between 0 and the specified number to each i
 transitionDuration | The duration in milliseconds of the animated transition between steps. The bigger the number, the "slower" the animation will appear | Any number between 100 and above (recommended 400)
 ease | use linear or ease transition between steps | one of the [CSS easing functions](https://easings.net/#)
 hinge (when optional) | The rotation pin point for rotation animation | `center`, `top left`, `top right`, `bottom left`, `bottom right`
-direction (when optional) | The direction of the animation transition | `UP`, `DOWN`, `LEFT`, `RIGHT`
+direction (when optional) | The direction of the animation transition. The direction can be absolute (e.g. `UP`), or relative to the scroll direction (e.g.`IN` | Absolute directions: `UP`, `DOWN`, `LEFT`, `RIGHT`; Relative directions: `IN`, `OUT`, `RIGHTWAY`, `LEFTWAY`
 
 ## Value Ranges of Different Animations
 
